@@ -25,14 +25,20 @@
 * `debug_raw_<profile_basename>.txt`: 디버깅 원본 텍스트 로그.
 
 ### 4. 가이드 문서 및 랩 매뉴얼
-* **[SETUP 가이드 - Telnet 버전.md](file:///c:/router_monitoring/라우터%20모니터링%20SETUP%20가이드%20-%20Telnet%20버전.md)**: 기본 Dynamips 라우터 설정 및 Telnet VTY 개방 절차.
-* **[자동화 가이드 - Telnet 버전.md](file:///c:/router_monitoring/라우터%20모니터링%20자동화%20가이드%20-%20Telnet%20버전.md)**: Python `capture_telnet.py` 동작 메커니즘 및 Process Switching CEF 비활성화 원리 분석.
-* **[SETUP 가이드 - SSH 버전.md](file:///c:/router_monitoring/라우터%20모니터링%20SETUP%20가이드%20-%20SSH%20버전.md)**: K9 이미지 검증, GNS3 VM Cloud 브릿지 구성, 가상 Loopback 인터페이스 IP 생성 및 OSPF 광고, 윈도우 정적 경로 추가 가이드. (보충: 순수 L2 스위치용 SVI 및 `ip default-gateway` 설정법 포함)
-* **[자동화 가이드 - SSH 버전.md](file:///c:/router_monitoring/라우터%20모니터링%20자동화%20가이드%20-%20SSH%20버전.md)**: Python `capture_ssh.py` 동작 원리 및 대표적인 SSH 3대 트러블슈팅(접속 거부, 도달 실패, 루프백 미수신, uBridge 소켓 끊김, STP 블로킹) 진단 해결표.
+* **[SETUP 가이드 - Telnet 버전.md](./라우터%20모니터링%20SETUP%20가이드%20-%20Telnet%20버전.md)**: 기본 Dynamips 라우터 설정 및 Telnet VTY 개방 절차.
+* **[자동화 가이드 - Telnet 버전.md](./라우터%20모니터링%20자동화%20가이드%20-%20Telnet%20버전.md)**: Python `capture_telnet.py` 동작 메커니즘 및 Process Switching CEF 비활성화 원리 분석.
+* **[SETUP 가이드 - SSH 버전.md](./라우터%20모니터링%20SETUP%20가이드%20-%20SSH%20버전.md)**: K9 이미지 검증, GNS3 VM Cloud 브릿지 구성, 가상 Loopback 인터페이스 IP 생성 및 OSPF 광고, 윈도우 정적 경로 추가 가이드. (보충: 순수 L2 스위치용 SVI 및 `ip default-gateway` 설정법 포함)
+* **[자동화 가이드 - SSH 버전.md](./라우터%20모니터링%20자동화%20가이드%20-%20SSH%20버전.md)**: Python `capture_ssh.py` 동작 원리 및 대표적인 SSH 3대 트러블슈팅(접속 거부, 도달 실패, 루프백 미수신, uBridge 소켓 끊김, STP 블로킹) 진단 해결표.
 
 ---
 
 ## 🚀 빠른 시작 가이드 (Quick Start)
+
+Python 환경에 의존성을 설치합니다.
+
+```bash
+python -m pip install netmiko
+```
 
 ### 1️⃣ Telnet 버전 구동
 1. **[SETUP 가이드 - Telnet 버전]**을 참고하여 GNS3 라우터에 Telnet 인증 설정을 적용합니다.
